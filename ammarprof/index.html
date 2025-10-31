@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>ملف تعريفي مع جدول</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .profile-container {
+            display: flex; /* يسمح بوضع الصورة والجدول جنباً إلى جنب */
+            align-items: flex-start; /* يبدأ العناصر من الأعلى */
+            gap: 30px; /* مسافة بين الصورة والجدول */
+            padding: 20px;
+            border: 1px solid #ccc;
+            width: 80%;
+            margin: auto;
+        }
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* لجعل الصورة دائرية */
+            object-fit: cover;
+            border: 3px solid #333;
+        }
+        table {
+            border-collapse: collapse; /* لإزالة الفراغات بين الخلايا */
+            width: 70%;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: right; /* محاذاة النص لليمين */
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>ملف شخصي - جدول وصورة</h1>
+
+    <div class="profile-container">
+
+        <div>
+            <img src="profile-pic.jpg" alt="صورة تعريفية للشخص" class="profile-photo">
+            <h2>الاسم: [عمار محمد محمد ناجي الشرعبي]</h2>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th colspan="2">البيانات الأساسية</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>المهنة</th>
+                    <td>مطور ويب</td>
+                </tr>
+                <tr>
+                    <th>البريد الإلكتروني</th>
+                    <td>alshrbymar469@gmail.com</td>
+                </tr>
+                <tr>
+                    <th>الهاتف</th>
+                    <td>+967 775462637</td>
+                </tr>
+                <tr>
+                    <th>المدينة</th>
+                    <td>تعز</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+    
+    
+
+</body>
+</html>
